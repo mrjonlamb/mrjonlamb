@@ -1,16 +1,18 @@
-## Hi there 👋
+# Jon Lamb
 
-<!--
-**mrjonlamb/mrjonlamb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Miami Beach, FL — Entrepreneur, founder, advisor, and investor.
 
-Here are some ideas to get you started:
+I build and scale tech startups, and consult and advise founders and operators on product and go-to-market strategy. My focus is AI and automotive technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Writing
+- Website: [jonlamb.xyz](https://www.jonlamb.xyz)
+- AutoTech Insights: [autotechinsights.com](https://www.autotechinsights.com) — automotive technology
+- Super Intelligence: [jonlamb.si](https://www.jonlamb.si) — AI and superintelligence
+
+## Companies
+- [Coverage in a Click](https://www.coverageinaclick.com)
+
+## Connect
+- [LinkedIn](https://www.linkedin.com/in/mrjonlamb)
+- [X](https://x.com/jonlamb)
+- [Medium](https://medium.com/@jonlamb.xyz)
